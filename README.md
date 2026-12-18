@@ -145,3 +145,9 @@ Practice card photographs, also via Wikimedia Commons:
 Three of the hero photographs are reused on practice cards.
 
 Manav Chambers is a fictional firm. The site may be read and shared with attribution; it may not be republished as another practice's website. All text and code © Manav Tyagi, except fonts, which are served under their own licences.
+
+## Skills
+
+Project skills live in [`skills/`](skills/) at the root of this project. Add new
+skills and updates there first; they are later synced into the main rule book,
+[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
