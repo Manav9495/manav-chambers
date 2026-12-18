@@ -2,6 +2,8 @@
 
 > A fictional Indian law firm website. Designed and built by [Manav Tyagi / manavportfolio.in](https://manavportfolio.in).
 
+> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+
 A static, multi-page corporate law-firm site with a Swiss editorial layout: warm white paper, deep navy ink, a bronze accent and a tan CTA band, set in Marcellus and DM Sans.
 
 **The firm is invented.** Manav Chambers, its people, addresses and contact details do not exist. The site is a design demonstration; see `/legal/disclaimer.html`.
