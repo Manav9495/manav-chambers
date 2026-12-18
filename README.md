@@ -2,7 +2,7 @@
 
 > A fictional Indian law firm website. Designed and built by [Manav Tyagi / manavportfolio.in](https://manavportfolio.in).
 
-> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+> **Skills:** managed from the central book `Manav-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
 
 A static, multi-page corporate law-firm site with a Swiss editorial layout: warm white paper, deep navy ink, a bronze accent and a tan CTA band, set in Marcellus and DM Sans.
 
@@ -152,4 +152,4 @@ Manav Chambers is a fictional firm. The site may be read and shared with attribu
 
 Project skills live in [`skills/`](skills/) at the root of this project. Add new
 skills and updates there first; they are later synced into the main rule book,
-[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+[`Manav-Design-Rull-Book`](https://github.com/Manav9495/Manav-Design-Rull-Book).
