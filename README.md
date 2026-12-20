@@ -1,3 +1,4 @@
+<!-- MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. -->
 # Manav Chambers
 
 > A fictional Indian law firm website. Designed and built by [Manav Tyagi / manavportfolio.in](https://manavportfolio.in).
@@ -153,3 +154,20 @@ Manav Chambers is a fictional firm. The site may be read and shared with attribu
 Project skills live in [`skills/`](skills/) at the root of this project. Add new
 skills and updates there first; they are later synced into the main rule book,
 [`Manav-Design-Rull-Book`](https://github.com/Manav9495/Manav-Design-Rull-Book).
+
+## Licences
+
+This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
+(PolyForm Noncommercial). The other licence texts are kept in the [`licences/`](licences)
+directory for reference and apply only to the asset types listed for them — they do
+not all govern the same files at the same time.
+
+| Licence | Applies to | Text file |
+| --- | --- | --- |
+| ManavPortfolio Proprietary | UI/UX case studies · Product design concepts · Design systems | [licences/LICENSE-ManavPortfolio-Proprietary.txt](licences/LICENSE-ManavPortfolio-Proprietary.txt) |
+| PolyForm Noncommercial | Personal websites · React applications | [licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt](licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt) |
+| CC BY-NC 4.0 | AI Agent Skills · Prompt collections | [licences/LICENSE-CC-BY-NC-4.0.txt](licences/LICENSE-CC-BY-NC-4.0.txt) |
+| CC BY-NC-ND 4.0 | Original illustrations | [licences/LICENSE-CC-BY-NC-ND-4.0.txt](licences/LICENSE-CC-BY-NC-ND-4.0.txt) |
+
+For licensing or collaboration enquiries, write to
+[contact@manavportfolio.in](mailto:contact@manavportfolio.in).
